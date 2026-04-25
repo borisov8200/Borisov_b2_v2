@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Конвертор единиц информации</string>
+    <string name="choiTv">Выбор единиц информации</string>
+    <string name="loginText">Введите логин</string>
+    <string name="passwordText">Введите пароль</string>
+    <string name="etEnterNum">Введите число</string>
+    <string name="btnRegText">Начать</string>
+    <string name="from">Из</string>
+    <string name="to">В</string>
+    <string name="tvResult">результат</string>
+    <string name="btn">Вычислить</string>
+    <string name="inputnumTv">Введенное число</string>
+    <string name="btnRegister">Регистрация</string>
+</resources>
